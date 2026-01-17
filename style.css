@@ -1,9 +1,15 @@
 * {
   margin: 0;
   padding: 0;
-
+  box-sizing: border-box;
 }
 
+/* add spacing so page content is not hidden under the fixed nav */
+body {
+  padding-top: 60px;
+}
+
+/* ================= NAVIGATION ================= */
 .nav {
   height: 60px;
   width: 100%;
@@ -15,6 +21,11 @@
   justify-content: center;
   z-index: 1000;
   align-items: center;
+  opacity: 0.8;
+}
+
+.nav li {
+  list-style: none !important;
 }
 
 .nav ul {
@@ -24,17 +35,12 @@
 
 .nav ul li {
   padding: 25px;
-  text-size-adjust: 10px;
   cursor: pointer;
   font-size: 12px;
   color: black;
   margin-top: 5px;
 }
 
-/* .nav:hover{
-        background-color: lightblue;
-        color: black;
-       } */
 .apple-icon img {
   width: 20px;
   height: 20px;
@@ -43,17 +49,19 @@
 .search-bar img {
   width: 20px;
   height: 20px;
+  color: black;
 }
 
 .shoping-bag img {
   width: 20px;
   height: 20px;
+  padding: 20px;
 }
 
+/* ================= NAV2 ================= */
 .nav2 {
   height: 50px;
   width: 100%;
-
   background-color: rgb(199, 194, 194);
 }
 
@@ -67,6 +75,7 @@
   font-size: 12px;
 }
 
+/* ================= HERO SECTION ================= */
 .hero {
   background-image: url(./hero_iphone_family__fuz5j2v5xx6y_medium.jpg);
   height: 520px;
@@ -75,11 +84,9 @@
   background-position: center;
   margin-top: 20px;
   text-align: center;
-
 }
 
 .hero h1 {
-  /* color: white; */
   padding-top: 15px;
   font-size: 50px;
 }
@@ -104,6 +111,7 @@
   color: white;
 }
 
+/* ================= SECTION 2 (AIRPODS) ================= */
 .section2 {
   height: 600px;
   width: 100%;
@@ -114,9 +122,6 @@
   margin-top: 20px;
   text-align: center;
   background-repeat: no-repeat;
-  /* padding: 60px; */
-
-
 }
 
 .section2 h1 {
@@ -138,7 +143,6 @@
   border: 1px solid blue;
   cursor: pointer;
   color: blue;
-
 }
 
 .section2 button:hover {
@@ -146,14 +150,7 @@
   color: white;
 }
 
-.Airpods {
-  width: 500px;
-  height: 500px;
-  font-weight: 100;
-
-  /* z-index: -50; */
-}
-
+/* ================= WATCH CONTENT ================= */
 .watch-content {
   height: 600px;
   width: 100%;
@@ -173,10 +170,8 @@
 }
 
 .watch-content p {
-  /* margin-top: 5px; */
   font-size: 25px;
   font-weight: 500;
-
 }
 
 .watch-content button {
@@ -187,7 +182,6 @@
   border: 1px solid blue;
   cursor: pointer;
   color: blue;
-
 }
 
 .watch-content button:hover {
@@ -195,13 +189,13 @@
   color: white;
 }
 
+/* ================= CONTAINERS ================= */
 .container {
   height: auto;
   width: 100%;
   background-color: lightgray;
   margin-top: 20px;
   display: flex;
-  /* flex-wrap: wrap; */
 }
 
 .content {
@@ -279,11 +273,11 @@
   color: white;
 }
 
+/* ================= CONTAINER 2 ================= */
 .container2 {
   height: auto;
   width: 100%;
   background-color: lightgray;
-  /* margin-top: 20px; */
   display: flex;
 }
 
@@ -308,7 +302,6 @@
 .third-content p {
   font-size: 25px;
   font-weight: 500;
-
 }
 
 .third-content button {
@@ -329,7 +322,6 @@
 .forth-content {
   height: 550px;
   width: 50%;
-  /* background-color: green; */
   margin: 0px 20px 20px 20px;
   background-image: url(./mp3.jpeg);
   background-size: cover;
@@ -358,18 +350,17 @@
   color: white;
 }
 
+/* ================= CONTAINER 3 ================= */
 .container3 {
   height: auto;
   width: 100%;
   background-color: lightgray;
-  /* margin-top: 20px; */
   display: flex;
 }
 
 .fifth-content {
   height: 550px;
   width: 50%;
-  /* background-color: green; */
   margin: 0px 20px 20px 20px;
   background-image: url(./17.jpeg);
   background-size: cover;
@@ -439,38 +430,26 @@
   color: white;
 }
 
+/* ================= FOOTER ================= */
 .text-main-container {
   color: white;
   padding: 20px 100px 0px 100px;
   background-color: rgb(28, 28, 29);
-
 }
 
 .last-container {
   padding: 20px 100px;
-  /* background-color: rgb(28, 28, 29); */
   display: flex;
   justify-content: center;
 }
 
 .last-container p {
   color: rgb(151, 138, 138);
-
   font-size: 20px;
 }
 
 .text-main-container hr {
   width: 100%;
-
-
-
-}
-
-
-/* add spacing so page content is not hidden under the fixed nav */
-body {
-  padding-top: 60px;
-  /* match .nav height */
 }
 
 .footer-links {
@@ -487,15 +466,308 @@ body {
   list-style: none;
   margin-top: 10px;
 }
-.links-content p{
+
+.links-content p {
   margin-top: 50px;
   text-align: start;
   color: rgb(151, 138, 138);
 }
-.links-content hr{
+
+.links-content hr {
   margin-top: 20px;
 }
-.last-line{
+
+.last-line {
   margin-top: 20px;
   color: rgb(151, 138, 138);
+}
+
+/* ================= MEDIA QUERIES ================= */
+
+/* Tablet and below (768px) */
+@media (max-width: 768px) {
+
+  /* Navigation */
+  .nav {
+    justify-content: space-between;
+    padding: 0 20px;
+    
+  }
+
+  .nav ul li {
+    display: none;
+  }
+
+  /* Nav2 */
+  .nav2 {
+    display: none;
+  }
+
+  /* Hero */
+  .hero {
+    height: 450px;
+    background-image: url(./hero_iphone_family__fuz5j2v5xx6y_small.jpg);
+  }
+
+  .hero h1 {
+    font-size: 36px;
+    padding-top: 20px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .hero button {
+    font-size: 14px;
+    padding: 8px 16px;
+    margin: 10px 5px;
+  }
+
+  /* Section2 */
+  .section2 {
+    height: 500px;
+    background-size: contain;
+  }
+
+  .section2 h1 {
+    font-size: 36px;
+  }
+
+  .section2 p {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+
+  .section2 button {
+    font-size: 14px;
+    padding: 8px 16px;
+    margin: 8px 5px;
+  }
+
+  /* Watch Content */
+  .watch-content {
+    height: 500px;
+  }
+
+  .watch-content h1 {
+    font-size: 36px;
+  }
+
+  .watch-content p {
+    font-size: 20px;
+    padding: 0 20px;
+  }
+
+  .watch-content button {
+    font-size: 14px;
+    padding: 8px 16px;
+    margin: 8px 5px;
+  }
+
+  /* Containers - Stack vertically */
+  .container,
+  .container2,
+  .container3 {
+    display: block;
+  }
+
+  .content,
+  .sec-content,
+  .third-content,
+  .forth-content,
+  .fifth-content,
+  .sixth-content {
+    width: 100%;
+    margin: 0 0 20px 0;
+    height: 500px;
+  }
+
+  .content h1,
+  .sec-content h1,
+  .third-content h1,
+  .forth-content h1,
+  .fifth-content h1,
+  .sixth-content h1 {
+    font-size: 36px;
+  }
+
+  .content p,
+  .sec-content p,
+  .third-content p,
+  .forth-content p,
+  .fifth-content p,
+  .sixth-content p {
+    font-size: 20px;
+    padding: 0 20px;
+  }
+
+  .content button,
+  .sec-content button,
+  .third-content button,
+  .forth-content button,
+  .fifth-content button,
+  .sixth-content button {
+    font-size: 14px;
+    padding: 8px 16px;
+    margin: 8px 5px;
+  }
+
+  /* Footer */
+  .text-main-container {
+    padding: 20px;
+  }
+
+  .last-container {
+    padding: 20px;
+  }
+
+  .last-container p {
+    font-size: 14px;
+  }
+
+  .footer-links {
+    display: none;
+  }
+
+  .links-content p {
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .last-line {
+    text-align: center;
+    font-size: 14px;
+  }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+
+  /* Hero */
+  .hero {
+    height: 350px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .hero button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  /* Section2 */
+  .section2 {
+    height: 400px;
+  }
+
+  .section2 h1 {
+    font-size: 28px;
+  }
+
+  .section2 p {
+    font-size: 14px;
+  }
+
+  /* Watch Content */
+  .watch-content {
+    height: 400px;
+  }
+
+  .watch-content h1 {
+    font-size: 28px;
+  }
+
+  .watch-content p {
+    font-size: 16px;
+  }
+
+  /* All content sections */
+  .content,
+  .sec-content,
+  .third-content,
+  .forth-content,
+  .fifth-content,
+  .sixth-content {
+    height: 400px;
+  }
+
+  .content h1,
+  .sec-content h1,
+  .third-content h1,
+  .forth-content h1,
+  .fifth-content h1,
+  .sixth-content h1 {
+    font-size: 28px;
+  }
+
+  .content p,
+  .sec-content p,
+  .third-content p,
+  .forth-content p,
+  .fifth-content p,
+  .sixth-content p {
+    font-size: 16px;
+  }
+
+  .content button,
+  .sec-content button,
+  .third-content button,
+  .forth-content button,
+  .fifth-content button,
+  .sixth-content button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  /* Footer */
+  .last-container p {
+    font-size: 12px;
+  }
+
+  .links-content p {
+    font-size: 12px;
+  }
+
+  .last-line {
+    font-size: 12px;
+  }
+}
+
+/* Large tablets and small desktops (769px to 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav ul li {
+    padding: 15px;
+    font-size: 11px;
+  }
+
+  .hero h1,
+  .section2 h1,
+  .watch-content h1 {
+    font-size: 42px;
+  }
+
+  .content h1,
+  .sec-content h1,
+  .third-content h1,
+  .forth-content h1,
+  .fifth-content h1,
+  .sixth-content h1 {
+    font-size: 42px;
+  }
+
+  .text-main-container {
+    padding: 20px 50px;
+  }
+
+  .last-container {
+    padding: 20px 50px;
+  }
 }

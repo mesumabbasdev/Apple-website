@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= NAVBAR ================= */
+
+.nav {
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0.9;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav ul li {
+    padding: 20px;
+    font-size: 12px;
+    cursor: pointer;
+    color: black;
+}
+
+.apple-icon img,
+.search-bar img,
+.shoping-bag img {
+    width: 18px;
+    height: 18px;
+}
+
+/* ================= SECOND NAV ================= */
+
+.nav2 {
+    height: 50px;
+    width: 100%;
+    background-color: rgb(199, 194, 194);
+}
+
+.nav2 p {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    background-image: url(./hero_iphone_family__fuz5j2v5xx6y_medium.jpg);
+    height: 520px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+.hero button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid blue;
+    background: transparent;
+    color: blue;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: blue;
+    color: white;
+}
+
+/* ================= COMMON SECTIONS ================= */
+
+.section2,
+.watch-content,
+.content,
+.sec-content,
+.third-content,
+.forth-content,
+.fifth-content,
+.sixth-content {
+    height: 550px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.section2 {
+    background-image: url(./airpods.jpeg);
+}
+
+.watch-content {
+    background-image: url(./watchs.jpeg);
+}
+
+.content {
+    background-image: url(./tablets.2.jpeg);
+}
+
+.sec-content {
+    background-image: url(./laptop.jpg);
+}
+
+.third-content {
+    background-image: url(./laptop.jpeg);
+}
+
+.forth-content {
+    background-image: url(./mp3.jpeg);
+}
+
+.fifth-content {
+    background-image: url(./17.jpeg);
+}
+
+.sixth-content {
+    background-image: url(./card.jpeg);
+}
+
+h1 {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 22px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 1px solid blue;
+    background: transparent;
+    color: blue;
+    cursor: pointer;
+}
+
+button:hover {
+    background: blue;
+    color: white;
+}
+
+/* ================= FLEX CONTAINERS ================= */
+
+.container,
+.container2,
+.container3 {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ================= FOOTER ================= */
+
+.text-main-container {
+    background-color: rgb(28, 28, 29);
+    color: rgb(151, 138, 138);
+    padding: 30px 100px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-links ul li {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.last-line {
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* ================= BODY FIX ================= */
+
+body {
+    padding-top: 60px;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    /* NAV */
+    .nav {
+        justify-content: space-between;
+        padding: 0 15px;
+    }
+
+    .nav ul li {
+        display: none;
+    }
+
+    /* HERO */
+    .hero {
+        height: auto;
+        padding: 40px 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    /* FLEX STACK */
+    .container,
+    .container2,
+    .container3 {
+        flex-direction: column;
+    }
+
+    .content,
+    .sec-content,
+    .third-content,
+    .forth-content,
+    .fifth-content,
+    .sixth-content {
+        width: 100%;
+        height: auto;
+        padding: 40px 15px;
+    }
+
+    /* FOOTER */
+    .footer-links {
+        display: none;
+    }
+
+    .text-main-container {
+        padding: 20px;
+        text-align: center;
+    }
+}
