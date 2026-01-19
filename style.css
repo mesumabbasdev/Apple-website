@@ -23,7 +23,9 @@ body {
   align-items: center;
   opacity: 0.8;
 }
-
+.apple-icon{
+  font-size: 22px;
+}
 .nav li {
   list-style: none !important;
 }
@@ -40,22 +42,14 @@ body {
   color: black;
   margin-top: 5px;
 }
-
-.apple-icon img {
-  width: 20px;
-  height: 20px;
+.nav-link-icons{
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  gap: 20px;
 }
-
-.search-bar img {
-  width: 20px;
-  height: 20px;
-  color: black;
-}
-
-.shoping-bag img {
-  width: 20px;
-  height: 20px;
-  padding: 20px;
+.nav-link-icons :nth-child(3){
+  display: none;
 }
 
 /* ================= NAV2 ================= */
@@ -502,6 +496,9 @@ body {
   .nav2 {
     display: none;
   }
+  .nav-link-icons :nth-child(3){
+  display: block;
+}
 
   /* Hero */
   .hero {
